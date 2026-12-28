@@ -8,7 +8,7 @@ website 4 a friend
   <h1> The Rogue Libraian </h1>
 </head>
 <body>
-  <h1>Soon this space will be filled with lots of information about said librarian!</h1>
+  <h2>Soon this space will be filled with lots of information about said librarian!</h2>
   <p>Barticus the Brave! "This critically acclaimed Kitty cat does not fear the depths of the spiritual realm!".</p>
 </body>
 </html>
